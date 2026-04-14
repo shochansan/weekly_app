@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+matplotlib
+numbers-parser
+openpyxl
